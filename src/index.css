@@ -1,0 +1,43 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+:root {
+  /* Emerald & Beige theme variables */
+  --emerald-900: #064e3b;
+  --emerald-700: #047857;
+  --emerald-600: #10b981;
+  --emerald-500: #34d399;
+  --beige-100: #f5f5dc;
+  --beige-200: #e6d5b8;
+  --bg-gradient-start: var(--emerald-700);
+  --bg-gradient-end: var(--beige-100);
+  --text-primary: #0f1720;
+  --card-bg: #ffffff;
+  --muted: #666666;
+}
+
+body {
+  background: linear-gradient(135deg, var(--bg-gradient-start) 0%, var(--bg-gradient-end) 100%);
+  min-height: 100vh;
+}
+
+code {
+  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
+    monospace;
+}
+
+#root {
+  min-height: 100vh;
+}
+
